@@ -1,0 +1,226 @@
+{
+  "metadata": {
+    "email": "24f2006299@ds.study.iitm.ac.in",
+    "version": "ce7fe1b1"
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Distributed Systems Handbook",
+      "category": "books",
+      "price": 15000.0,
+      "stock": 2,
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "name": "Data Engineering Playbook",
+      "category": "books",
+      "price": 12345.67,
+      "stock": 3,
+      "rating": 4.7
+    },
+    {
+      "id": 3,
+      "name": "ML Ops Field Guide",
+      "category": "books",
+      "price": 11543.3,
+      "stock": 3,
+      "rating": 4.9
+    },
+    {
+      "id": 4,
+      "name": "Nimbus Phone X",
+      "category": "electronics",
+      "price": 79999.0,
+      "stock": 14,
+      "rating": 4.5
+    },
+    {
+      "id": 5,
+      "name": "Aurora Earbuds",
+      "category": "electronics",
+      "price": 9999.5,
+      "stock": 52,
+      "rating": 4.2
+    },
+    {
+      "id": 6,
+      "name": "Trail Runner Shoes",
+      "category": "fashion",
+      "price": 4599.0,
+      "stock": 40,
+      "rating": 4.3
+    },
+    {
+      "id": 7,
+      "name": "City Backpack",
+      "category": "fashion",
+      "price": 2999.0,
+      "stock": 70,
+      "rating": 4.1
+    },
+    {
+      "id": 8,
+      "name": "Ergo Chair",
+      "category": "furniture",
+      "price": 18999.0,
+      "stock": 18,
+      "rating": 4.6
+    },
+    {
+      "id": 9,
+      "name": "Standing Desk",
+      "category": "furniture",
+      "price": 32999.0,
+      "stock": 9,
+      "rating": 4.4
+    },
+    {
+      "id": 10,
+      "name": "Ceramic Dinner Set",
+      "category": "home",
+      "price": 3499.0,
+      "stock": 33,
+      "rating": 4.0
+    },
+    {
+      "id": 11,
+      "name": "Smart Air Purifier",
+      "category": "home",
+      "price": 16499.0,
+      "stock": 12,
+      "rating": 4.5
+    },
+    {
+      "id": 12,
+      "name": "Protein Blend 2kg",
+      "category": "grocery",
+      "price": 2499.0,
+      "stock": 65,
+      "rating": 4.4
+    },
+    {
+      "id": 13,
+      "name": "Organic Coffee Beans",
+      "category": "grocery",
+      "price": 899.0,
+      "stock": 120,
+      "rating": 4.6
+    },
+    {
+      "id": 14,
+      "name": "Yoga Mat Pro",
+      "category": "sports",
+      "price": 1899.0,
+      "stock": 55,
+      "rating": 4.3
+    },
+    {
+      "id": 15,
+      "name": "Adjustable Dumbbells",
+      "category": "sports",
+      "price": 15999.0,
+      "stock": 16,
+      "rating": 4.7
+    },
+    {
+      "id": 16,
+      "name": "Kids STEM Kit",
+      "category": "toys",
+      "price": 2799.0,
+      "stock": 46,
+      "rating": 4.5
+    },
+    {
+      "id": 17,
+      "name": "Puzzle Master 1000",
+      "category": "toys",
+      "price": 699.0,
+      "stock": 95,
+      "rating": 4.2
+    },
+    {
+      "id": 18,
+      "name": "Noise Curtain",
+      "category": "home",
+      "price": 2199.0,
+      "stock": 49,
+      "rating": 4.1
+    },
+    {
+      "id": 19,
+      "name": "4K Action Camera",
+      "category": "electronics",
+      "price": 22499.0,
+      "stock": 21,
+      "rating": 4.4
+    },
+    {
+      "id": 20,
+      "name": "Travel Flask",
+      "category": "grocery",
+      "price": 499.0,
+      "stock": 150,
+      "rating": 4.0
+    },
+    {
+      "id": 21,
+      "name": "Laptop Sleeve 15in",
+      "category": "fashion",
+      "price": 1299.0,
+      "stock": 88,
+      "rating": 4.3
+    },
+    {
+      "id": 22,
+      "name": "Desk Lamp",
+      "category": "furniture",
+      "price": 2599.0,
+      "stock": 37,
+      "rating": 4.2
+    },
+    {
+      "id": 23,
+      "name": "Speed Jump Rope",
+      "category": "sports",
+      "price": 799.0,
+      "stock": 110,
+      "rating": 4.1
+    }
+  ],
+  "aggregations": {
+    "books": {
+      "count": 3,
+      "inventoryValue": 101666.91
+    },
+    "electronics": {
+      "count": 3,
+      "inventoryValue": 2112439.0
+    },
+    "fashion": {
+      "count": 3,
+      "inventoryValue": 508202.0
+    },
+    "furniture": {
+      "count": 3,
+      "inventoryValue": 735136.0
+    },
+    "home": {
+      "count": 3,
+      "inventoryValue": 421206.0
+    },
+    "grocery": {
+      "count": 3,
+      "inventoryValue": 345165.0
+    },
+    "sports": {
+      "count": 3,
+      "inventoryValue": 448319.0
+    },
+    "toys": {
+      "count": 2,
+      "inventoryValue": 195159.0
+    }
+  }
+}
